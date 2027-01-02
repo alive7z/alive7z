@@ -17,7 +17,7 @@
   <a href="https://leetcode.com/alive7z">
     <img src="https://img.shields.io/badge/LeetCode-alive7z-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode"/>
   </a>
-  <a href="https://drive.google.com/file/d/1MblySMuEVx3o7ArA_1ktYDMCzUKHWVEh/view?usp=sharing>"
+  <a href="https://drive.google.com/file/d/1MblySMuEVx3o7ArA_1ktYDMCzUKHWVEh/view?usp=sharing">
     <img src="https://img.shields.io/badge/Resume-View-4285F4?style=for-the-badge&amp;logo=googledrive&amp;logoColor=white" alt="View Resume"/>
   </a>
 </div>
