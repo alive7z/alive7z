@@ -104,6 +104,32 @@
 </p>
 </td>
 </tr>
+<tr>
+<td width="100%" valign="top">
+<h3 align="center">Krikbuzz Live</h3>
+<p align="center"><b>Real-Time T20 Match Centre</b></p>
+<p>Real-time T20 match centre built with native WebSockets, React 19, Express 5, and MongoDB for gap-free live updates, deterministic scoring, and fact-grounded AI assistance.</p>
+<p><strong>✨ Highlights</strong></p>
+<ul>
+  <li>Save-before-broadcast sequence numbers &amp; in-memory replay buffer for zero-gap, zero-duplicate reconnects</li>
+  <li>Deterministic scoring &amp; over-prediction locking backed by MongoDB unique indexes (E11000→409)</li>
+  <li>500 ms reaction batching &amp; rolling-deploy auto-resync so live updates never freeze</li>
+  <li>Fact-grounded AI layer (Gemini primary, Groq fallback) with 14-intent code fast-path, numeric validation &amp; template fallbacks</li>
+  <li>Optional Redis pub/sub verified via Docker Compose &amp; 2,200+ automated tests</li>
+</ul>
+<p><strong>🛠️ Tech</strong></p>
+<p>
+  <code>React 19</code> <code>Node.js</code> <code>Express 5</code> <code>MongoDB</code>
+  <br/>
+  <code>WebSockets</code> <code>Redis</code> <code>Docker</code>
+</p>
+<p align="center">
+  <a href="https://github.com/alive7z/YOUR_KRIKBUZZ_REPO">
+    <img src="https://img.shields.io/badge/View_Repository-0969DA?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Krikbuzz Live Repository"/>
+  </a>
+</p>
+</td>
+</tr>
 </table>🛠️ Tech Stack
 <p align="center">
 <b>Languages</b>
